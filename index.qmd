@@ -1,12 +1,63 @@
 ---
-title: art
-authors:
-  - name: Norah Jones
-    affiliation: The University
-    roles: writing
-    corresponding: true
+title: "Aerobic and Anaerobic Respiration: A Comparative Analysis"
+author: "Kelly L. Purdy"
+affiliation: "CCBC"
+format:
+  html:
+    toc: false
+    number-sections: false
+  pdf:
+    documentclass: apa7
+    fontsize: 12pt
+    linestretch: 2
+    papersize: letter
 bibliography: references.bib
 ---
 
-## Section
-This is a simple placeholder for the manuscript's main document [@knuth84].
+## Introduction
+
+Cellular respiration is a fundamental biochemical process through which living organisms convert energy stored in glucose into adenosine triphosphate (ATP), the energy currency of the cell. This process is essential for sustaining metabolic functions such as growth, repair, movement, and cellular maintenance. Respiration occurs through two primary pathways: aerobic respiration, which requires oxygen, and anaerobic respiration, which proceeds in the absence of oxygen. Although both pathways begin with glycolysis, they differ substantially in efficiency, location, and by‑products (Urry et al., 2020).
+
+---
+
+## Overview of Cellular Respiration
+
+Cellular respiration consists of a sequence of enzyme‑controlled reactions designed to harvest energy from organic molecules. Glucose is the most commonly used substrate because of its abundance and ease of metabolism. The ultimate goal of respiration is the production of ATP through electron transfer reactions and chemiosmosis. The availability of oxygen determines whether cells proceed through aerobic respiration or rely on anaerobic pathways such as fermentation (LibreTexts, 2024).
+
+---
+
+## Aerobic Respiration
+
+Aerobic respiration is the most efficient method for ATP production and occurs in the mitochondria of eukaryotic cells. The process consists of four main stages: glycolysis, pyruvate oxidation, the citric acid (Krebs) cycle, and oxidative phosphorylation. Oxygen acts as the final electron acceptor in the electron transport chain, allowing for the complete oxidation of glucose (Urry et al., 2020).
+
+This pathway produces approximately 36–38 ATP molecules per glucose molecule, making it ideal for sustained cellular activity. The primary by‑products, carbon dioxide and water, are non‑toxic and easily eliminated from the organism (Biology Corner, 2023).
+
+---
+
+## Anaerobic Respiration
+
+Anaerobic respiration occurs when oxygen is unavailable or insufficient. Glycolysis remains the initial stage of energy production; however, the absence of oxygen prevents the electron transport chain from functioning. To maintain glycolysis, cells rely on fermentation pathways that regenerate NAD⁺ (LibreTexts, 2024).
+
+In animals, lactic acid fermentation converts pyruvate into lactic acid, while in plants and yeast, alcoholic fermentation produces ethanol and carbon dioxide. Anaerobic respiration yields only two ATP molecules per glucose, making it far less efficient than aerobic respiration. Additionally, the accumulation of lactic acid can lead to muscle fatigue if not removed (Urry et al., 2020).
+
+---
+
+## Comparison of Aerobic and Anaerobic Respiration
+
+Aerobic respiration is characterized by its high efficiency and reliance on oxygen, whereas anaerobic respiration provides a rapid but limited energy source in low‑oxygen conditions. Aerobic processes occur mainly in mitochondria, while anaerobic processes take place in the cytoplasm. Despite its inefficiency, anaerobic respiration is vital for survival during oxygen shortages and plays a key role in industrial applications such as fermentation (Biology Corner, 2023).
+
+---
+
+## Biological Significance
+
+Both respiratory pathways are essential for life. Aerobic respiration supports prolonged energy demands in complex organisms, while anaerobic respiration allows temporary survival and rapid energy production during intense physical activity or hypoxic conditions. Together, these processes demonstrate the adaptability of metabolic systems to fluctuating environmental conditions (LibreTexts, 2024).
+
+---
+
+## Conclusion
+
+Aerobic and anaerobic respiration are complementary metabolic pathways that enable organisms to meet their energy requirements under varying oxygen conditions. While aerobic respiration provides a high yield of ATP through oxygen‑dependent processes, anaerobic respiration offers a crucial alternative when oxygen is limited. Understanding these pathways highlights the efficiency, flexibility, and evolutionary significance of cellular energy production.
+
+---
+
+## References
