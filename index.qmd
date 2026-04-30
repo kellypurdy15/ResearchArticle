@@ -7,11 +7,6 @@ format:
   html:
     theme: cosmo
     toc: false
-    comments:
-      hypothesis: true
-
-manuscript:
-  article: index.qmd
 
 bibliography: references.bib
 csl: apa.csl
